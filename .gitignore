@@ -1,0 +1,17 @@
+# terraform
+
+.terraform/
+
+*.tfstate
+
+*.tfstate.backup
+
+terraform.tfvars
+
+*.tfvars
+
+
+
+# others
+
+.DS_Store
